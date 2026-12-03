@@ -1,0 +1,27 @@
+PASSO A PASSO (Windows / Linux / Mac)
+
+1) Extraia o ZIP inteiro. NÃO copie arquivos soltos: a estrutura de pastas precisa ficar assim:
+
+   plataforma_estudos/
+     servidor/  (app.py, database.py, models.py, auth.py, estudos.db, routes/, services/)
+     cliente/   (main.py, api_client.py, telas/)
+
+2) Abra a pasta plataforma_estudos no VS Code (File > Open Folder).
+
+3) Instale as bibliotecas (no terminal):
+      pip install flask requests
+   (se "pip" não funcionar, use:  python -m pip install flask requests)
+
+4) Terminal 1 - servidor (a pasta tem que ser "servidor"):
+      cd servidor
+      python app.py
+
+5) Terminal 2 - cliente (a pasta tem que ser "cliente"):
+      cd cliente
+      python main.py
+
+O banco (estudos.db) já vai pronto dentro de servidor/. Se apagar, ele é recriado sozinho ao rodar o app.py.
+
+Sublinhado amarelo no VS Code em "flask" ou "routes": é só aviso do editor. Resolva assim:
+ - Ctrl+Shift+P > "Python: Select Interpreter" e escolha o Python onde você rodou o pip install.
+ - Rode sempre dentro das pastas servidor/ e cliente/ (passos 4 e 5).
